@@ -1,0 +1,17 @@
+{
+  "name": "hr-offboarding-handover-clearance",
+  "displayName": "Quy trình nghỉ việc, bàn giao tài sản và thu hồi quyền hệ thống",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hr-offboarding-handover-clearance",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quy trình nghỉ việc, bàn giao tài sản và thu hồi quyền hệ thống - Chuẩn hóa quy trình tiếp nhận nghỉ việc (Offboarding) | AI Skill Nhân sự & BHXH",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hr-offboarding-handover-clearance cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hr-offboarding-handover-clearance"
+  ]
+}
